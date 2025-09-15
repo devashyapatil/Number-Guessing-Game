@@ -1,0 +1,44 @@
+# ======================================
+# Android Studio / Gradle Project
+# ======================================
+
+# --- OS / System ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Gradle Build ---
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+
+# --- IDE Specific ---
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# --- Local Config ---
+local.properties
+*.keystore
+*.jks
+
+# --- Logs / Reports ---
+*.log
+*.hprof
+
+# --- Generated Files ---
+app/release/
+app/debug/
+generated/
